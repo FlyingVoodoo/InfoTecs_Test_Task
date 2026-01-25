@@ -1,0 +1,58 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Build directories
+build/
+bin/
+out/
+Release/
+Debug/
+x64/
+x86/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+*.vcxproj*
+*.code-workspace
+.vs/
+
+# Doxygen
+Doxyfile
+docs/
+doxygen_*.tmp
+*.dox
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+ehthumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*~
+*.swp
+*.swo
+
+# Test executables
+test.exe
+test
+
+# Cache
+__pycache__/
+*.cache
+.cache/
